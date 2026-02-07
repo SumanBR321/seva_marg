@@ -1,0 +1,44 @@
+# Generated .gitignore for Android / Flutter / Python mixed project
+
+# Flutter / Dart
+.dart_tool/
+/.flutter-plugins
+/.flutter-plugins-dependencies
+/.packages
+pubspec.lock
+build/
+/**/build/
+
+# Android / Gradle
+.gradle/
+local.properties
+**/app/build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Visual Studio / Windows artifacts
+windows/flutter/ephemeral/
+windows/runner/Runner.exe
+*.exe
+*.dll
+*.pdb
+
+# Python
+venv/
+env/
+myenv/
+__pycache__/
+*.py[cod]
+
+# Misc
+.DS_Store
+*.log
+*.tmp
+*.swp
+/.history/
+
+# Keep local config private
+local.properties
